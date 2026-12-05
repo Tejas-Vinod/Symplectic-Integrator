@@ -3,7 +3,7 @@
 This project compares Symplectic Euler and Velocity-Verlet for GEO orbit
 simulations, with and without Earth's J2 perturbation. It was prepared for
 AOE 6314 - Advanced Dynamics  and investigates trajectory accuracy, computational
-cost, and covariance propagation. An accompanying presentation can be found at:
+cost, and covariance propagation. An accompanying presentation can be found at: [Video Link](https://virginiatech-my.sharepoint.com/:v:/g/personal/tejasv22_vt_edu/IQBIVHJMW9QXQrFesCHkbHoNAapldmHq5K25JisV7c9MEKM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=T7gXrd)
 
 ## Requirements
 
